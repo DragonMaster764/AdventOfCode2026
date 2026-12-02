@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-One small puzzle a day, with two separate parts. All puzzles fit the holiday season and follow a central story. You can solve it in whatever language you want — I'm going with Python this year again.
+One small puzzle a day, with two separate parts. All puzzles fit the holiday season and follow a central story. You can solve it in whatever language you want — I'm going with Python again this year.
 
 My files are organized where each folder is a day, with part 1 and part 2 inside.
 
