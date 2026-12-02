@@ -8,7 +8,7 @@ My files are organized where each folder is a day, with part 1 and part 2 inside
 
 | Day | Part 1 | Part 2 |
 |:---:|:------:|:------:|
-| 1   | 🟩     | 🟨     |
+| 1   | 🟩     | 🟩     |
 | 2   | ⬜     | ⬜     |
 | 3   | ⬜     | ⬜     |
 | 4   | ⬜     | ⬜     |
