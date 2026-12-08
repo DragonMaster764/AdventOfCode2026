@@ -11,7 +11,7 @@ My files are organized where each folder is a day, with part 1 and part 2 inside
 | 1   | 🟩     | 🟩     |
 | 2   | 🟩     | 🟩     |
 | 3   | 🟩     | 🟩     |
-| 4   | 🟩     | ⬜     |
+| 4   | 🟩     | 🟩     |
 | 5   | ⬜     | ⬜     |
 | 6   | ⬜     | ⬜     |
 | 7   | ⬜     | ⬜     |
